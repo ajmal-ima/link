@@ -60,6 +60,13 @@
     .mail a.btn { display: inline-block; text-decoration: none; margin-top: .5rem; font-size: 1.05rem; word-break: break-all; }
     .page .foot { text-align: center; margin-top: 2.2rem; }
     .page .foot nav { justify-content: center; }
+    .pills { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; }
+    .pills a {
+      display: inline-flex; align-items: center; min-height: 44px; padding: 0 .85rem;
+      font-family: var(--hand); font-size: 1.25rem; color: var(--ink); text-decoration: none;
+      border: 1.5px solid var(--ink); border-radius: 999px 900px 999px 950px; background: var(--card, var(--paper));
+    }
+    .pills a:hover { box-shadow: 2px 2px 0 var(--ink); }
   </style>
   <script type="application/ld+json">
   {
@@ -99,6 +106,16 @@
       <p class="lede">Physicist in Kerala and Bangalore. PhD research in molecular quantum mechanics, teaching, and small tools for learning physics.</p>
     </section>
 
+    <section class="group" aria-labelledby="start">
+      <h2 id="start"><span>Start here</span></h2>
+      <ul class="links">
+        <li><a class="card" href="https://ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>ajmal.science</h3><p>Who I am and what I work on.</p></a></li>
+        <li><a class="card" href="https://edu.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>Try the physics tools</h3><p>A qubit, the double slit, a pendulum and more, free for any classroom.</p></a></li>
+        <li><a class="card" href="https://consult.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>Invite me to talk or book a call</h3><p>Schools, colleges, meetups and early quantum startups.</p></a></li>
+        <li><a class="card" href="mailto:ajmal1729@gmail.com"><span class="arrow" aria-hidden="true">→</span><h3>Email me</h3><p>ajmal1729@gmail.com</p></a></li>
+      </ul>
+    </section>
+
     <section class="group" aria-labelledby="latest">
       <h2 id="latest"><span>Latest research</span></h2>
       <a class="card feature" href="https://research.ajmal.science/noise-graph/">
@@ -113,32 +130,6 @@
       </div>
     </section>
 
-    <section class="group" aria-labelledby="sites">
-      <h2 id="sites"><span>My pages</span></h2>
-      <ul class="links">
-        <li><a class="card" href="https://ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>ajmal.science</h3><p>Who I am, what I work on, talks and writing.</p></a></li>
-        <li><a class="card" href="https://research.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>research</h3><p>PhD work, theses and research projects.</p></a></li>
-        <li><a class="card" href="https://edu.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>edu</h3><p>Interactive physics tools for the classroom: a qubit, the double slit, a pendulum and more.</p></a></li>
-        <li><a class="card" href="https://labs.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>labs</h3><p>An open lab notebook: experiments, simulations and work in progress.</p></a></li>
-        <li><a class="card" href="https://community.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>community</h3><p>Free groups for learning physics and quantum computing together, often in Malayalam.</p></a></li>
-        <li><a class="card" href="https://careers.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>careers</h3><p>Career guidance for physics students, from the path I took.</p></a></li>
-        <li><a class="card" href="https://consult.ajmal.science/"><span class="arrow" aria-hidden="true">→</span><h3>consult</h3><p>Book a call: schools, colleges, talks and early quantum startups.</p></a></li>
-      </ul>
-    </section>
-
-    <section class="group" aria-labelledby="elsewhere">
-      <h2 id="elsewhere"><span>Elsewhere</span></h2>
-      <div class="social">
-        <a class="card" href="https://www.linkedin.com/in/ajmal-ima" rel="noopener me"><h3>LinkedIn</h3><p>ajmal-ima</p></a>
-        <a class="card" href="https://www.instagram.com/ajmalqx/" rel="noopener me"><h3>Instagram</h3><p>@ajmalqx</p></a>
-        <a class="card" href="https://www.instagram.com/deceptve/" rel="noopener me"><h3>Instagram</h3><p>@deceptve, public page</p></a>
-        <a class="card" href="https://x.com/ajmalphyx" rel="noopener me"><h3>X</h3><p>@ajmalphyx</p></a>
-        <a class="card" href="https://www.researchgate.net/profile/Ajmal-Ibn-Mohammed-Althaf" rel="noopener me"><h3>ResearchGate</h3><p>papers and theses</p></a>
-        <a class="card" href="https://www.youtube.com/@ajmal1" rel="noopener me"><h3>YouTube</h3><p>@ajmal1, mostly Malayalam</p></a>
-        <a class="card" href="https://github.com/ajmal-ima" rel="noopener me"><h3>GitHub</h3><p>ajmal-ima</p></a>
-      </div>
-    </section>
-
     <section class="group" aria-labelledby="groups">
       <h2 id="groups"><span>Join in</span></h2>
       <ul class="links">
@@ -147,13 +138,36 @@
       </ul>
     </section>
 
+    <section class="group" aria-labelledby="sites">
+      <h2 id="sites"><span>More of my pages</span></h2>
+      <div class="social">
+        <a class="card" href="https://research.ajmal.science/"><h3>research</h3><p>PhD work and research projects</p></a>
+        <a class="card" href="https://labs.ajmal.science/"><h3>labs</h3><p>an open lab notebook</p></a>
+        <a class="card" href="https://community.ajmal.science/"><h3>community</h3><p>free groups, often in Malayalam</p></a>
+        <a class="card" href="https://careers.ajmal.science/"><h3>careers</h3><p>guidance for physics students</p></a>
+      </div>
+    </section>
+
     <section class="group" aria-labelledby="work">
       <h2 id="work"><span>QuantumX</span></h2>
       <p class="aside" style="margin-bottom:.6rem">The company I co-founded.</p>
-      <ul class="links">
-        <li><a class="card" href="https://quantumx.foundation/" rel="noopener"><span class="arrow" aria-hidden="true">→</span><h3>quantumx.foundation</h3><p>The main site.</p></a></li>
-        <li><a class="card" href="https://quantumx.school/" rel="noopener"><span class="arrow" aria-hidden="true">→</span><h3>quantumx.school</h3><p>Quantum Access School, where I teach.</p></a></li>
-        <li><a class="card" href="https://quantumx.ventures/" rel="noopener"><span class="arrow" aria-hidden="true">→</span><h3>quantumx.ventures</h3><p>Venture building.</p></a></li>
+      <div class="social">
+        <a class="card" href="https://quantumx.foundation/" rel="noopener"><h3>quantumx.foundation</h3><p>the main site</p></a>
+        <a class="card" href="https://quantumx.school/" rel="noopener"><h3>quantumx.school</h3><p>where I teach</p></a>
+        <a class="card" href="https://quantumx.ventures/" rel="noopener"><h3>quantumx.ventures</h3><p>venture building</p></a>
+      </div>
+    </section>
+
+    <section class="group" aria-labelledby="elsewhere">
+      <h2 id="elsewhere"><span>Elsewhere</span></h2>
+      <ul class="pills">
+        <li><a href="https://www.linkedin.com/in/ajmal-ima" rel="noopener me">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/ajmalqx/" rel="noopener me">Instagram @ajmalqx</a></li>
+        <li><a href="https://www.instagram.com/deceptve/" rel="noopener me">Instagram @deceptve</a></li>
+        <li><a href="https://x.com/ajmalphyx" rel="noopener me">X @ajmalphyx</a></li>
+        <li><a href="https://www.researchgate.net/profile/Ajmal-Ibn-Mohammed-Althaf" rel="noopener me">ResearchGate</a></li>
+        <li><a href="https://www.youtube.com/@ajmal1" rel="noopener me">YouTube @ajmal1</a></li>
+        <li><a href="https://github.com/ajmal-ima" rel="noopener me">GitHub</a></li>
       </ul>
     </section>
 
