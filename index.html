@@ -69,15 +69,24 @@
     .pills a:hover { box-shadow: 2px 2px 0 var(--ink); }
   </style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "url": "https://link.ajmal.science/",
-    "mainEntity": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://link.ajmal.science/#website",
+      "url": "https://link.ajmal.science/",
+      "name": "link.ajmal.science",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://ajmal.science/#person"
+      }
+    },
+    {
       "@type": "Person",
+      "@id": "https://ajmal.science/#person",
       "name": "Ajmal Ibn Mohammed Althaf",
       "url": "https://ajmal.science/",
-      "email": "mailto:ajmal@mail.instinct.com",
       "sameAs": [
         "https://www.linkedin.com/in/ajmal-ima",
         "https://www.instagram.com/ajmalqx/",
@@ -88,8 +97,21 @@
         "https://github.com/ajmal-ima"
       ]
     },
-    "inLanguage": "en-IN"
-  }
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://link.ajmal.science/",
+      "mainEntity": {
+        "@id": "https://ajmal.science/#person"
+      },
+      "inLanguage": "en-IN",
+      "@id": "https://link.ajmal.science/#webpage",
+      "isPartOf": {
+        "@id": "https://link.ajmal.science/#website"
+      }
+    }
+  ]
+}
   </script>
   <script defer src="/gc.js"></script>
   <script defer data-goatcounter="https://ajmalscience.goatcounter.com/count" src="/count.js"></script>
